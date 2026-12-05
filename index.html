@@ -1,0 +1,55 @@
+
+
+```html
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10254a">
+  <title>ChemSmart AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">⚗️</div>
+    <div>
+      <h1>ChemSmart AI</h1>
+      <p>Teman Belajar Kimia SMA</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <h2>Halo, mau belajar kimia apa hari ini?</h2>
+      <p>Tanyakan materi kimia dan pelajari konsepnya langkah demi langkah.</p>
+    </section>
+
+    <section class="topics">
+      <h3>Pilih materi</h3>
+      <div class="topic-list">
+        <button onclick="askTopic('Stoikiometri')">Stoikiometri</button>
+        <button onclick="askTopic('Ikatan Kimia')">Ikatan Kimia</button>
+        <button onclick="askTopic('Redoks')">Reaksi Redoks</button>
+        <button onclick="askTopic('Termokimia')">Termokimia</button>
+      </div>
+    </section>
+
+    <section class="chat">
+      <h3>Percakapan Kimia</h3>
+      <div id="messages">
+        <div class="bot">Halo! Aku ChemSmart AI. Tulis pertanyaan kimia yang ingin kamu pelajari.</div>
+      </div>
+      <form id="chatForm">
+        <input id="question" type="text" placeholder="Tulis pertanyaan kimia..." required>
+        <button type="submit">Kirim</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+```
+
